@@ -90,10 +90,10 @@
     "slug": "crazy-marvin",
     "status": "down",
     "uptime": "99.72%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "93.48%",
-    "uptimeMonth": "93.11%",
-    "uptimeYear": "99.21%",
+    "uptimeDay": "91.50%",
+    "uptimeWeek": "92.27%",
+    "uptimeMonth": "92.83%",
+    "uptimeYear": "99.18%",
     "time": 295,
     "timeDay": 0,
     "timeWeek": 212,
@@ -118,7 +118,7 @@
       "2026-12-06": 73,
       "2026-12-05": 261,
       "2026-12-10": 324,
-      "2026-12-12": 0
+      "2026-12-12": 122
     }
   },
   {
@@ -130,7 +130,7 @@
     "uptime": "98.82%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "76.26%",
-    "uptimeMonth": "78.07%",
+    "uptimeMonth": "78.35%",
     "uptimeYear": "93.81%",
     "time": 222,
     "timeDay": 194,
