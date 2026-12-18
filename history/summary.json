@@ -8,12 +8,12 @@
     "uptime": "99.98%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.85%",
+    "uptimeMonth": "99.28%",
     "uptimeYear": "99.89%",
     "time": 130,
     "timeDay": 84,
-    "timeWeek": 95,
-    "timeMonth": 110,
+    "timeWeek": 90,
+    "timeMonth": 100,
     "timeYear": 131,
     "dailyMinutesDown": {
       "2025-12-19": 25,
@@ -36,7 +36,7 @@
     "uptimeYear": "99.99%",
     "time": 205,
     "timeDay": 225,
-    "timeWeek": 244,
+    "timeWeek": 203,
     "timeMonth": 189,
     "timeYear": 206,
     "dailyMinutesDown": {
@@ -56,7 +56,7 @@
     "uptimeYear": "99.99%",
     "time": 294,
     "timeDay": 115,
-    "timeWeek": 233,
+    "timeWeek": 219,
     "timeMonth": 302,
     "timeYear": 292,
     "dailyMinutesDown": {
@@ -91,11 +91,11 @@
     "uptime": "99.71%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "95.69%",
-    "uptimeMonth": "92.12%",
+    "uptimeMonth": "92.54%",
     "uptimeYear": "99.12%",
     "time": 330,
     "timeDay": 68,
-    "timeWeek": 191,
+    "timeWeek": 185,
     "timeMonth": 200,
     "timeYear": 287,
     "dailyMinutesDown": {
@@ -125,16 +125,16 @@
     "url": "https://sneak.page",
     "icon": "https://icons.duckduckgo.com/ip3/sneak.page.ico",
     "slug": "sneak-page",
-    "status": "down",
-    "uptime": "98.77%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "85.35%",
-    "uptimeMonth": "78.79%",
-    "uptimeYear": "93.54%",
+    "status": "up",
+    "uptime": "98.76%",
+    "uptimeDay": "72.31%",
+    "uptimeWeek": "81.40%",
+    "uptimeMonth": "78.29%",
+    "uptimeYear": "93.47%",
     "time": 215,
-    "timeDay": 192,
-    "timeWeek": 212,
-    "timeMonth": 207,
+    "timeDay": 214,
+    "timeWeek": 223,
+    "timeMonth": 208,
     "timeYear": 215,
     "dailyMinutesDown": {
       "2026-08-25": 22,
@@ -219,7 +219,7 @@
       "2026-12-07": 1195,
       "2026-12-14": 633,
       "2026-12-13": 844,
-      "2026-12-18": 0
+      "2026-12-18": 399
     }
   }
 ]
