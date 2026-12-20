@@ -12,7 +12,7 @@
     "uptimeYear": "99.89%",
     "time": 130,
     "timeDay": 60,
-    "timeWeek": 83,
+    "timeWeek": 80,
     "timeMonth": 85,
     "timeYear": 131,
     "dailyMinutesDown": {
@@ -35,7 +35,7 @@
     "uptimeYear": "99.99%",
     "time": 204,
     "timeDay": 68,
-    "timeWeek": 179,
+    "timeWeek": 175,
     "timeMonth": 188,
     "timeYear": 206,
     "dailyMinutesDown": {
@@ -55,7 +55,7 @@
     "uptimeYear": "99.99%",
     "time": 294,
     "timeDay": 289,
-    "timeWeek": 244,
+    "timeWeek": 247,
     "timeMonth": 301,
     "timeYear": 293,
     "dailyMinutesDown": {
@@ -88,13 +88,13 @@
     "slug": "crazy-marvin",
     "status": "up",
     "uptime": "99.69%",
-    "uptimeDay": "82.73%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "96.49%",
     "uptimeMonth": "93.65%",
     "uptimeYear": "99.06%",
     "time": 330,
-    "timeDay": 209,
-    "timeWeek": 186,
+    "timeDay": 245,
+    "timeWeek": 177,
     "timeMonth": 200,
     "timeYear": 287,
     "dailyMinutesDown": {
@@ -125,16 +125,16 @@
     "url": "https://sneak.page",
     "icon": "https://icons.duckduckgo.com/ip3/sneak.page.ico",
     "slug": "sneak-page",
-    "status": "down",
-    "uptime": "98.75%",
-    "uptimeDay": "88.63%",
-    "uptimeWeek": "77.65%",
-    "uptimeMonth": "79.35%",
-    "uptimeYear": "93.41%",
+    "status": "up",
+    "uptime": "98.72%",
+    "uptimeDay": "41.04%",
+    "uptimeWeek": "74.40%",
+    "uptimeMonth": "77.78%",
+    "uptimeYear": "93.28%",
     "time": 215,
-    "timeDay": 0,
-    "timeWeek": 212,
-    "timeMonth": 197,
+    "timeDay": 222,
+    "timeWeek": 213,
+    "timeMonth": 198,
     "timeYear": 216,
     "dailyMinutesDown": {
       "2026-08-26": 190,
@@ -219,7 +219,7 @@
       "2026-12-14": 633,
       "2026-12-13": 844,
       "2026-12-18": 613,
-      "2026-12-20": 164
+      "2026-12-20": 849
     }
   }
 ]
