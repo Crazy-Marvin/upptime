@@ -12,7 +12,7 @@
     "uptimeYear": "99.89%",
     "time": 130,
     "timeDay": 72,
-    "timeWeek": 75,
+    "timeWeek": 77,
     "timeMonth": 84,
     "timeYear": 131,
     "dailyMinutesDown": {
@@ -35,9 +35,9 @@
     "uptimeYear": "99.99%",
     "time": 204,
     "timeDay": 97,
-    "timeWeek": 137,
+    "timeWeek": 144,
     "timeMonth": 187,
-    "timeYear": 204,
+    "timeYear": 205,
     "dailyMinutesDown": {
       "2026-02-24": 32
     }
@@ -55,7 +55,7 @@
     "uptimeYear": "99.99%",
     "time": 294,
     "timeDay": 328,
-    "timeWeek": 264,
+    "timeWeek": 256,
     "timeMonth": 306,
     "timeYear": 293,
     "dailyMinutesDown": {
@@ -86,16 +86,16 @@
     "url": "https://crazymarvin.com",
     "icon": "https://icons.duckduckgo.com/ip3/crazymarvin.com.ico",
     "slug": "crazy-marvin",
-    "status": "up",
+    "status": "down",
     "uptime": "99.69%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.49%",
-    "uptimeMonth": "94.08%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "96.48%",
+    "uptimeMonth": "94.94%",
     "uptimeYear": "99.06%",
     "time": 330,
     "timeDay": 249,
-    "timeWeek": 205,
-    "timeMonth": 201,
+    "timeWeek": 198,
+    "timeMonth": 200,
     "timeYear": 286,
     "dailyMinutesDown": {
       "2026-01-20": 27,
@@ -117,7 +117,8 @@
       "2026-12-05": 261,
       "2026-12-10": 324,
       "2026-12-12": 434,
-      "2026-12-19": 354
+      "2026-12-19": 354,
+      "2026-12-23": 0
     }
   },
   {
@@ -127,14 +128,14 @@
     "slug": "sneak-page",
     "status": "up",
     "uptime": "98.71%",
-    "uptimeDay": "74.70%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "81.88%",
-    "uptimeMonth": "77.37%",
+    "uptimeMonth": "78.18%",
     "uptimeYear": "93.22%",
-    "time": 215,
-    "timeDay": 184,
-    "timeWeek": 206,
-    "timeMonth": 197,
+    "time": 216,
+    "timeDay": 154,
+    "timeWeek": 199,
+    "timeMonth": 200,
     "timeYear": 216,
     "dailyMinutesDown": {
       "2026-08-26": 146,
