@@ -13,7 +13,7 @@
     "time": 130,
     "timeDay": 80,
     "timeWeek": 81,
-    "timeMonth": 85,
+    "timeMonth": 84,
     "timeYear": 130,
     "dailyMinutesDown": {
       "2026-04-12": 18,
@@ -95,7 +95,7 @@
     "time": 330,
     "timeDay": 80,
     "timeWeek": 231,
-    "timeMonth": 205,
+    "timeMonth": 203,
     "timeYear": 286,
     "dailyMinutesDown": {
       "2026-01-20": 27,
@@ -129,14 +129,14 @@
     "slug": "sneak-page",
     "status": "down",
     "uptime": "98.69%",
-    "uptimeDay": "30.25%",
-    "uptimeWeek": "70.26%",
-    "uptimeMonth": "78.30%",
-    "uptimeYear": "93.12%",
+    "uptimeDay": "22.17%",
+    "uptimeWeek": "69.10%",
+    "uptimeMonth": "78.03%",
+    "uptimeYear": "93.09%",
     "time": 216,
     "timeDay": 176,
     "timeWeek": 189,
-    "timeMonth": 194,
+    "timeMonth": 192,
     "timeYear": 217,
     "dailyMinutesDown": {
       "2026-09-01": 296,
@@ -221,7 +221,7 @@
       "2026-12-20": 849,
       "2026-12-21": 364,
       "2026-12-24": 997,
-      "2026-12-25": 176
+      "2026-12-25": 293
     }
   }
 ]
