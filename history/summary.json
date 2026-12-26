@@ -89,12 +89,12 @@
     "status": "up",
     "uptime": "99.68%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "94.80%",
+    "uptimeWeek": "96.75%",
     "uptimeMonth": "94.95%",
     "uptimeYear": "98.99%",
     "time": 330,
     "timeDay": 117,
-    "timeWeek": 218,
+    "timeWeek": 225,
     "timeMonth": 201,
     "timeYear": 286,
     "dailyMinutesDown": {
@@ -127,19 +127,18 @@
     "url": "https://sneak.page",
     "icon": "https://icons.duckduckgo.com/ip3/sneak.page.ico",
     "slug": "sneak-page",
-    "status": "up",
-    "uptime": "98.68%",
-    "uptimeDay": "76.46%",
-    "uptimeWeek": "71.86%",
+    "status": "down",
+    "uptime": "98.69%",
+    "uptimeDay": "91.20%",
+    "uptimeWeek": "71.85%",
     "uptimeMonth": "77.27%",
-    "uptimeYear": "93.03%",
+    "uptimeYear": "93.09%",
     "time": 216,
     "timeDay": 235,
     "timeWeek": 198,
     "timeMonth": 195,
     "timeYear": 217,
     "dailyMinutesDown": {
-      "2026-09-01": 296,
       "2026-09-02": 239,
       "2026-09-06": 359,
       "2026-09-08": 356,
@@ -221,7 +220,8 @@
       "2026-12-20": 849,
       "2026-12-21": 364,
       "2026-12-24": 997,
-      "2026-12-25": 628
+      "2026-12-25": 628,
+      "2026-12-26": 0
     }
   }
 ]
