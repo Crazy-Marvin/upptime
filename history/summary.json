@@ -14,7 +14,7 @@
     "timeDay": 76,
     "timeWeek": 84,
     "timeMonth": 84,
-    "timeYear": 116,
+    "timeYear": 117,
     "dailyMinutesDown": {
       "2026-04-12": 18,
       "2026-05-16": 27,
@@ -128,16 +128,16 @@
     "url": "https://sneak.page",
     "icon": "https://icons.duckduckgo.com/ip3/sneak.page.ico",
     "slug": "sneak-page",
-    "status": "down",
-    "uptime": "98.66%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "83.03%",
-    "uptimeMonth": "80.45%",
-    "uptimeYear": "92.93%",
-    "time": 218,
-    "timeDay": 143,
-    "timeWeek": 190,
-    "timeMonth": 189,
+    "status": "up",
+    "uptime": "98.65%",
+    "uptimeDay": "77.86%",
+    "uptimeWeek": "80.58%",
+    "uptimeMonth": "79.72%",
+    "uptimeYear": "92.87%",
+    "time": 217,
+    "timeDay": 136,
+    "timeWeek": 187,
+    "timeMonth": 188,
     "timeYear": 218,
     "dailyMinutesDown": {
       "2026-09-06": 359,
@@ -224,7 +224,8 @@
       "2026-12-26": 397,
       "2026-12-29": 275,
       "2026-12-28": 362,
-      "2026-12-31": 0
+      "2027-01-01": 23,
+      "2026-12-31": 296
     }
   }
 ]
